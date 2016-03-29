@@ -65,8 +65,8 @@ Le programme ci-dessus envoie un signbal pwm ici regler a 0%
 
 ## Relever des différent signal pwm :
 ### Signal a 25% :
-![](https://github.com/alexandrekong/LPAII-Domotique/blob/master/pwm25.png)
+![](https://github.com/alexandrekong/LPAII-Domotique/blob/Image/pwm25.png)
 ### Signal a 50% :
-![](https://github.com/alexandrekong/LPAII-Domotique/blob/master/pwm50.png)
+![](https://github.com/alexandrekong/LPAII-Domotique/blob/Image/pwm50.png)
 ### Signal a 100% :
-![](https://github.com/alexandrekong/LPAII-Domotique/blob/master/pwm100.png)
+![](https://github.com/alexandrekong/LPAII-Domotique/blob/Image/pwm100.png)
