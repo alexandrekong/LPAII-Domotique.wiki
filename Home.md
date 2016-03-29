@@ -46,3 +46,4 @@ Welcome to the LPAII-Domotique wiki!
         Détection d’obstacle 				=> OK
 
 ## Synoptique :
+![](https://github.com/alexandrekong/LPAII-Domotique/blob/master/synoptique.png)
