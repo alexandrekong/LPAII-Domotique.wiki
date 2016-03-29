@@ -272,6 +272,3 @@
     }
 
 Le programme ci-dessus alterne entre 'HELLO' et 'hello' tout les 500ms
-
-## encodeur rotatif KY040 :
-![](https://github.com/alexandrekong/LPAII-Domotique/blob/master/encodeurRotatif.png)
