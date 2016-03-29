@@ -19,21 +19,21 @@ Welcome to the LPAII-Domotique wiki!
 
 ## Objectifs atteint :
 -	Testes de : 
-Arduino Uno 		=> OK
+        Arduino Uno 		=> OK
 
-Capteur IR		=> OK
+        Capteur IR		=> OK
 
-Hacheur 		=> OK
+        Hacheur 		=> OK
 
-Encodeur rotatif 	=> OK
+        Encodeur rotatif 	=> OK
 
-Ecran LCD 		=> OK
+        Ecran LCD 		=> OK
 
-Capteur ultrason	=> NON
+        Capteur ultrason	=> NON
 
-Servo moteur 		=> NON
+        Servo moteur 		=> NON
 
-Boussole		=> NON
+        Boussole		=> NON
 
 -	Fonctionnement du robot suivant direction :
         Contrôle de la vitesse et le sens du moteur 	=> OK
