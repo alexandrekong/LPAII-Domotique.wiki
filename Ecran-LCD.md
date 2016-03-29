@@ -14,5 +14,6 @@
 
 ## Programme teste :
 
-Affiche alternativement 'HELLO' et 'hello' tout les 500ms
+Affiche 'Hello World'
+
 programme : https://github.com/alexandrekong/LPAII-Domotique/blob/Programe/affiche_hello_world.ino
