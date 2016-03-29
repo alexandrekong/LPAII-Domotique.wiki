@@ -36,9 +36,11 @@ Welcome to the LPAII-Domotique wiki!
         Boussole		=> NON
 
 -	Fonctionnement du robot suivant direction :
+
         Contrôle de la vitesse et le sens du moteur 	=> OK
 
 -	Fonctionnement robot avec commande Bluetooth 	=> NON
 
 -	Scan infrarouge :
+
         Détection d’obstacle 				=> OK
