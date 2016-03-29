@@ -1,6 +1,6 @@
 Welcome to the LPAII-Domotique wiki!
 # Projet : mini robot suiveur de ligne
-![](https://github.com/alexandrekong/LPAII-Domotique/blob/Image/synoptique.png)
+
 ## Cahier des charges :
 -	Testes des différents éléments
 -	Fonctionnement du robot suivant une direction 
@@ -42,4 +42,4 @@ Welcome to the LPAII-Domotique wiki!
 
 ## Synoptique :
 
-![](https://github.com/alexandrekong/LPAII-Domotique/blob/master/synoptique.png)
+![](https://github.com/alexandrekong/LPAII-Domotique/blob/Image/synoptique.png)
