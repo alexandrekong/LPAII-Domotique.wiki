@@ -42,3 +42,5 @@ Welcome to the LPAII-Domotique wiki!
 ## Synoptique :
 
 ![](https://github.com/alexandrekong/LPAII-Domotique/blob/master/synoptique.png)
+
+## Teste écran LCD Nokia 5110 :
