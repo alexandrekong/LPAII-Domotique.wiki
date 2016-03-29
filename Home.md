@@ -5,6 +5,8 @@ Welcome to the LPAII-Domotique wiki!
 -	Fonctionnement du robot suivant direction 
 -	Fonctionnement robot avec commande Bluetooth
 -	Scan infrarouge (détection d’obstacle)
+
+
 ## Matériel disponible :
 - 3 US + support à placer à l’avant
 - 2 servo + support tourelle à placer sur la plateforme
