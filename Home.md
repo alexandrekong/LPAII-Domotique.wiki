@@ -2,7 +2,7 @@ Welcome to the LPAII-Domotique wiki!
 # Projet : mini robot suiveur de ligne 
 ## Cahier des charges :
 -	Testes des différents éléments
--	Fonctionnement du robot suivant direction 
+-	Fonctionnement du robot suivant une direction 
 -	Fonctionnement robot avec commande Bluetooth
 -	Scan infrarouge (détection d’obstacle)
 
@@ -29,7 +29,7 @@ Welcome to the LPAII-Domotique wiki!
         Servo moteur      => NON
         Boussole          => NON
 
--	Fonctionnement du robot suivant direction :
+-	Fonctionnement du robot suivant une direction :
 
         Contrôle de la vitesse et le sens du moteur 	=> OK
 
