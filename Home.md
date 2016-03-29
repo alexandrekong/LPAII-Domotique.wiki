@@ -1,2 +1,2 @@
 Welcome to the LPAII-Domotique wiki!
-# Projet : mini robot suiveur de ligne :
+# Projet : mini robot suiveur de ligne 1
