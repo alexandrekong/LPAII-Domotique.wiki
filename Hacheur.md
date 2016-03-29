@@ -67,3 +67,5 @@ Le programme ci-dessus envoie un signbal pwm ici regler a 0%
 ### Signal a 25% :
 ![](https://github.com/alexandrekong/LPAII-Domotique/blob/master/pwm25.png)
 ### Signal a 50% :
+![](https://github.com/alexandrekong/LPAII-Domotique/blob/master/pwm50.png)
+### Signal a 100% :
