@@ -45,4 +45,4 @@ Welcome to the LPAII-Domotique wiki!
 
         Détection d’obstacle 				=> OK
 
-![Synoptique](https://github.com/unicorn.png)
+## Synoptique :
