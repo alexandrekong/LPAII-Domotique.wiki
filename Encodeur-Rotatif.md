@@ -1,5 +1,5 @@
 ## encodeur rotatif KY040 :
-![](https://github.com/alexandrekong/LPAII-Domotique/blob/master/encodeurRotatif.png)
+![](https://github.com/alexandrekong/LPAII-Domotique/blob/Image/encodeurRotatif.png)
 
 ## Cablage :
 
