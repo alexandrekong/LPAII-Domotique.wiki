@@ -15,3 +15,23 @@ Welcome to the LPAII-Domotique wiki!
 - 1 arduino uno
 - 1 capteur infrarouge 4x4 (température)
 - 1 bouton rotatif + LCD nokia5110
+
+
+## Objectifs atteint :
+-	Testes de : 
+Arduino Uno 		=> OK
+Capteur IR		=> OK
+Hacheur 		=> OK
+Encodeur rotatif 	=> OK
+Ecran LCD 		=> OK
+Capteur ultrason	=> NON
+Servo moteur 		=> NON
+Boussole		=> NON
+
+-	Fonctionnement du robot suivant direction :
+        Contrôle de la vitesse et le sens du moteur 	=> OK
+
+-	Fonctionnement robot avec commande Bluetooth 	=> NON
+
+-	Scan infrarouge :
+        Détection d’obstacle 				=> OK
