@@ -44,3 +44,5 @@ Welcome to the LPAII-Domotique wiki!
 -	Scan infrarouge :
 
         Détection d’obstacle 				=> OK
+
+![Synoptique](https://github.com/unicorn.png)
