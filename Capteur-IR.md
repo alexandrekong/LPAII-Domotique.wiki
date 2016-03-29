@@ -1,5 +1,5 @@
 ## Teste du capteur IR
-![](https://github.com/alexandrekong/LPAII-Domotique/blob/master/capteurIR.png)
+![](https://github.com/alexandrekong/LPAII-Domotique/blob/Image/capteurIR.png)
 
 ## Cablage :
     OUT  => A5
