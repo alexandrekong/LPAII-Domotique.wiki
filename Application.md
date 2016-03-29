@@ -1,5 +1,3 @@
-## Application
-
 ## Programme :
         #define PIN_SCE   10 
         #define PIN_RESET 8  
