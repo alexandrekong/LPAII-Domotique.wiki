@@ -22,7 +22,7 @@ Le programme ci-dessous envoie un signbal pwm.
 
 reglage du pwm possible dans le #define pwm (valeur entre 0 et 255)
 
-lien : https://github.com/alexandrekong/LPAII-Domotique/blob/Programe/pwm.ino
+lien : https://github.com/alexandrekong/LPAII-Domotique/blob/master/Programme/pwm/pwm.ino
 
 ## Relever des différent signal pwm :
 ### Signal a 25% :
