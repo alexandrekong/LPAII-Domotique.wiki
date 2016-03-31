@@ -43,3 +43,15 @@ Welcome to the LPAII-Domotique wiki!
 ## Synoptique :
 
 ![](https://github.com/alexandrekong/LPAII-Domotique/blob/Image/synoptique.png)
+
+Le microcontrôleur gère la partie traitement.
+
+Le capteur infrarouge envoie au microcontrôleur une valeur analogique en fonction de cette valeur le micro en déduira-s’il y à détection d’obstacle.
+
+L’afficheur LCD affiche le menu afin de configurer la vitesse et le sens de rotation des moteurs.
+
+La boussole indique la position du robot dans l’espace.
+
+Le hacheur délivre une tension au moteur en fonction du signal pwm envoyé par le micro
+L’encodeur permet le réglage manuel de la vitesse et du sens de rotation.
+
